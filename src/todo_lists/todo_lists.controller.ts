@@ -44,4 +44,3 @@ export class TodoListsController {
     return this.todoListsService.delete(param.todoListId);
   }
 }
-
